@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lo3bt Tounsi - BY BILEL MHAIR</title>
+
+  <!-- Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Apple support -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lo3bt Tounsi">
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+
+  <meta name="theme-color" content="#c0392b">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+  <div class="game-box">
+    <h1>🇹🇳 Lo3bt Tounsi</h1>
+    <footer>Made with ❤️ <br> <strong>BY BILEL MHAIR</strong></footer>
+  </div>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js")
+        .then(() => console.log("✅ Service Worker Registered"))
+        .catch(err => console.error("SW error:", err));
+    }
+  </script>
+</body>
+</html>
